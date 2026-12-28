@@ -1,0 +1,21 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "PaymentServiceApplication",
+            "request": "launch",
+            "mainClass": "com.lakshan.payment_service.PaymentServiceApplication",
+            "projectName": "com.lakshan-payment-service"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-OrderServiceApplication<com.lakshan-order-service>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.lakshan.order_service.OrderServiceApplication",
+            "projectName": "com.lakshan-order-service",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

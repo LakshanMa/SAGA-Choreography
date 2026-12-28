@@ -19,7 +19,7 @@ public class OrderPublisherConfig {
     }
 
     @Bean
-    public Supplier<Flux<OrderEvent>> orderSuplier(Sinks.Many<OrderEvent> sinks){
+    public Supplier<Flux<OrderEvent>> orderSupplier(Sinks.Many<OrderEvent> sinks){
         return sinks::asFlux;
     }
 }
